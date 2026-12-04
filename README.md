@@ -1,15 +1,9 @@
 ## Hey there 😁
 
-I am João Relvas, a Bsc Student in Informatics and Computer Engineering @ Instituto Superior Técnico, based on Portugal.
+I am João Relvas, a final year Bsc Student in Informatics and Computer Engineering @ Instituto Superior Técnico, based on Portugal.
 
-- 🔭 Currently working on a 3D Web Eletromagnetism Playground, and some smaller projects.                                         
-      (https://faralab-ist.github.io/faralab-app/)
+- Currently working on web applications for ESN Lisboa and in personal projects.
 
-- 🌱 Currently learning about Quantum Computing and AI.
-  
-- 👯 Looking to collaborate on ambitious projects where I can grow as a developer, contribute meaningfully, and learn from people from the most diverse areas.
-
-- 🎶 Moved by sound, always listening to something.
   
 - 📫 How to reach me:
   - [Email](relvasjv@gmail.com)
