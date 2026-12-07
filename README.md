@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=O%20Teu%20Nome&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20Backend%20%26%20Data&descAlignY=60&descSize=18" alt="banner" width="100%"/>
-
 <p>
   <a href="https://www.linkedin.com/in/joao-relvas"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:joao.p.relvas@tecnico.ulisboa.pt"><img src="https://img.shields.io/badge/Email-203a43?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
@@ -90,17 +88,6 @@ Simulator for teaching purposes, used in physics classes.
 - Theoretically verified with Physics professors.
 
 </details>
-
----
-
-## 📈 Estatísticas
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=o-teu-utilizador&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=o-teu-utilizador&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="linguagens"/>
-
-</div>
 
 ---
 
