@@ -91,6 +91,10 @@ Simulator for teaching purposes, used in physics classes.
 
 ---
 
+<img src="https://komarev.com/ghpvc/?username=joao-relvas&label=Visits&color=2c5364&style=flat-square" alt="visitas"/>
+
+---
+
 ## 📫 Contacto
 
 <div align="center">
