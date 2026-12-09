@@ -21,7 +21,7 @@ Software Engineering student at Instituto Superior Técnico with focus in **low-
 
 ---
 
-## 🛠️ Tecnologias
+## 🛠️ Technologies
 
 <div align="center">
 
@@ -95,7 +95,7 @@ Simulator for teaching purposes, used in physics classes.
 
 ---
 
-## 📫 Contacto
+## 📫 Contacts
 
 <div align="center">
 
